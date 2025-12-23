@@ -1,0 +1,27 @@
+✅ Keyboard Auto-Focus Issue Fixed
+
+PROBLEM:
+- When pressing the "+" (Add Meals) button, the keyboard automatically appeared
+- This blocked the view of food and meal options
+- Users couldn't see the search interface before typing
+
+SOLUTION:
+- Removed `autoFocus` property from search input (line 467)
+- Removed `autoFocus` property from custom food name input (line 396)
+- Now keyboard only appears when user manually taps the input field
+
+FILES MODIFIED:
+- app/(tabs)/nutrition.tsx (removed autoFocus from 2 TextInput components)
+
+RESULT:
+- Modal opens smoothly showing all options
+- Search bar and custom food form visible without keyboard
+- Keyboard appears only when user taps input fields
+- Better UX on both Android and iOS
+- No layout overlap or spacing issues
+
+TESTED:
+- Opening Add Meals modal shows clean interface
+- Tapping search bar opens keyboard normally
+- Custom food form works as expected
+- KeyboardAvoidingView still handles keyboard spacing correctly

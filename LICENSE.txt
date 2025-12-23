@@ -1,0 +1,5 @@
+Copyright © 2025 Jonathan Beau Clarkson Jr
+
+This source code was developed by the original creator, Jonathan Beau Clarkson Jr.
+The buyer of this demo app receives rights to use, modify, and resell it,
+but the original creator credit must remain in documentation.
